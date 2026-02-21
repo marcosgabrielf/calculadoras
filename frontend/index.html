@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora - Juros Compostos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="content" role="main">
+    <h1>Calculadora de Juros Compostos</h1>
+
+    <form id="form" novalidate>
+      <label>
+        Valor mensal (R$)
+        <input name="monthlyValue" type="number" step="any" min="0" placeholder="Ex: 100" required autocomplete="off" />
+      </label>
+
+      <label>
+        Valor inicial (R$) — opcional
+        <input name="initialValue" type="number" step="any" min="0" placeholder="Deixe vazio para 0" autocomplete="off" />
+      </label>
+
+      <label>
+        Meses
+        <input name="months" type="number" step="1" min="1" placeholder="Ex: 12" required autocomplete="off" />
+      </label>
+
+      <div class="actions">
+        <button type="submit" id="submitBtn">Calcular</button>
+        <button type="button" id="resetBtn">Limpar</button>
+      </div>
+    </form>
+
+    <div id="status" aria-live="polite" class="status"></div>
+
+    <section id="output" class="output" aria-label="Resultado"></section>
+  </main>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
